@@ -104,12 +104,12 @@
 
 | Activity | Actor | Repository | Time (UTC+7) |
 |---|---|---|---|
+| 📦 Pushed `main` | [`@0xshijn`](https://github.com/0xshijn) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `01/12 21:35 UTC+7` |
+| 🔀 PR merged #2 | [`@hex0x44`](https://github.com/hex0x44) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `01/12 21:35 UTC+7` |
+| 💬 Commented #2 | [`@0xshijn`](https://github.com/0xshijn) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `01/12 21:34 UTC+7` |
+| 🔀 PR opened #2 | [`@hex0x44`](https://github.com/hex0x44) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `01/12 20:53 UTC+7` |
+| ✨ Created branch | [`@hex0x44`](https://github.com/hex0x44) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `01/12 20:50 UTC+7` |
 | 🔀 PR merged #1 | [`@hex0x44`](https://github.com/hex0x44) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `01/12 20:36 UTC+7` |
-| 🔀 PR opened #1 | [`@hex0x44`](https://github.com/hex0x44) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `01/12 20:26 UTC+7` |
-| ⭐ Starred | [`@0xshijn`](https://github.com/0xshijn) | [`0xshijn/antigravity-custom-theme-mod`](https://github.com/0xshijn/antigravity-custom-theme-mod) | `28/11 23:13 UTC+7` |
-| 📦 Pushed `main` | [`@0xshijn`](https://github.com/0xshijn) | [`0xshijn/antigravity-custom-theme-mod`](https://github.com/0xshijn/antigravity-custom-theme-mod) | `28/11 22:58 UTC+7` |
-| 🚀 Released `v1.1.0` | [`@0xshijn`](https://github.com/0xshijn) | [`0xshijn/antigravity-custom-theme-mod`](https://github.com/0xshijn/antigravity-custom-theme-mod) | `28/11 22:47 UTC+7` |
-| ✨ Created branch | [`@0xshijn`](https://github.com/0xshijn) | [`0xshijn/antigravity-custom-theme-mod`](https://github.com/0xshijn/antigravity-custom-theme-mod) | `28/11 22:46 UTC+7` |
 
 </div>
 
