@@ -104,12 +104,12 @@
 
 | Activity | Actor | Repository | Time (UTC+7) |
 |---|---|---|---|
+| 📦 Pushed `main` | [`@0xshijn`](https://github.com/0xshijn) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `07/12 17:52 UTC+7` |
+| 🔀 PR merged #4 | [`@vh9112006-lab`](https://github.com/vh9112006-lab) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `07/12 17:52 UTC+7` |
 | 🔀 PR opened #4 | [`@vh9112006-lab`](https://github.com/vh9112006-lab) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `05/12 10:15 UTC+7` |
 | ✨ Created branch | [`@vh9112006-lab`](https://github.com/vh9112006-lab) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `05/12 10:15 UTC+7` |
 | 📦 Pushed `main` | [`@0xshijn`](https://github.com/0xshijn) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `05/12 10:13 UTC+7` |
 | 🔀 PR merged #3 | [`@vh9112006-lab`](https://github.com/vh9112006-lab) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `05/12 10:13 UTC+7` |
-| 📦 Pushed `erd-fix` | [`@vh9112006-lab`](https://github.com/vh9112006-lab) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `05/12 10:09 UTC+7` |
-| 🔀 PR opened #3 | [`@vh9112006-lab`](https://github.com/vh9112006-lab) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `05/12 10:03 UTC+7` |
 
 </div>
 
