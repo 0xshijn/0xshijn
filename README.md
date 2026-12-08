@@ -107,9 +107,9 @@
 | 🔀 PR opened #5 | [`@Daria893`](https://github.com/Daria893) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `08/12 10:16 UTC+7` |
 | 📦 Pushed `main` | [`@0xshijn`](https://github.com/0xshijn) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `07/12 17:55 UTC+7` |
 | 📦 Pushed `develop` | [`@0xshijn`](https://github.com/0xshijn) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `07/12 17:55 UTC+7` |
-| 🔀 PR merged #4 | [`@vh9112006-lab`](https://github.com/vh9112006-lab) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `07/12 17:52 UTC+7` |
-| 🔀 PR opened #4 | [`@vh9112006-lab`](https://github.com/vh9112006-lab) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `05/12 10:15 UTC+7` |
-| ✨ Created branch | [`@vh9112006-lab`](https://github.com/vh9112006-lab) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `05/12 10:15 UTC+7` |
+| 🔀 PR merged #4 | [`@T3by999`](https://github.com/T3by999) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `07/12 17:52 UTC+7` |
+| 🔀 PR opened #4 | [`@T3by999`](https://github.com/T3by999) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `05/12 10:15 UTC+7` |
+| ✨ Created branch | [`@T3by999`](https://github.com/T3by999) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `05/12 10:15 UTC+7` |
 
 </div>
 
@@ -119,7 +119,6 @@
   <a href="https://github.com/ttkienn" title="@ttkienn starred 0xshijn/igchat-v2"><img src="https://avatars.githubusercontent.com/u/87187870?v=4&s=56" width="28" height="28" alt="@ttkienn" /></a>
   <a href="https://github.com/dafeshh" title="@dafeshh starred 0xshijn/igchat-v2"><img src="https://avatars.githubusercontent.com/u/175527415?v=4&s=56" width="28" height="28" alt="@dafeshh" /></a>
   <a href="https://github.com/patonobro" title="@patonobro starred 0xshijn/igchat-v2"><img src="https://avatars.githubusercontent.com/u/183926351?v=4&s=56" width="28" height="28" alt="@patonobro" /></a>
-  <a href="https://github.com/m008v" title="@m008v starred 0xshijn/igchat-v2"><img src="https://avatars.githubusercontent.com/u/96736064?v=4&s=56" width="28" height="28" alt="@m008v" /></a>
 </div>
 <!--END_SECTION:activity-->
 
