@@ -117,8 +117,6 @@
   <sub><b>Recent Stargazers</b></sub><br />
   <a href="https://github.com/0xshijn" title="@0xshijn starred 0xshijn/antigravity-custom-theme-mod"><img src="https://avatars.githubusercontent.com/u/240699867?v=4&s=56" width="28" height="28" alt="@0xshijn" /></a>
   <a href="https://github.com/ttkienn" title="@ttkienn starred 0xshijn/igchat-v2"><img src="https://avatars.githubusercontent.com/u/87187870?v=4&s=56" width="28" height="28" alt="@ttkienn" /></a>
-  <a href="https://github.com/dafeshh" title="@dafeshh starred 0xshijn/igchat-v2"><img src="https://avatars.githubusercontent.com/u/175527415?v=4&s=56" width="28" height="28" alt="@dafeshh" /></a>
-  <a href="https://github.com/patonobro" title="@patonobro starred 0xshijn/igchat-v2"><img src="https://avatars.githubusercontent.com/u/183926351?v=4&s=56" width="28" height="28" alt="@patonobro" /></a>
 </div>
 <!--END_SECTION:activity-->
 
