@@ -97,7 +97,7 @@
 
 <!--START_SECTION:activity-->
 <div align="center">
-  <sub><b>Repos:</b> <code>6</code> &nbsp;·&nbsp; <b>Total Stars:</b> <code>6</code> &nbsp;·&nbsp; <b>Forks:</b> <code>0</code> &nbsp;·&nbsp; <i>Synced automatically via GitHub Actions</i></sub>
+  <sub><b>Repos:</b> <code>6</code> &nbsp;·&nbsp; <b>Total Stars:</b> <code>5</code> &nbsp;·&nbsp; <b>Forks:</b> <code>0</code> &nbsp;·&nbsp; <i>Synced automatically via GitHub Actions</i></sub>
 </div>
 
 <div align="center">
