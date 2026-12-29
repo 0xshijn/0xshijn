@@ -104,12 +104,12 @@
 
 | Activity | Actor | Repository | Time (UTC+7) |
 |---|---|---|---|
+| 🔀 PR merged #6 | [`@0xshijn`](https://github.com/0xshijn) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `29/12 19:33 UTC+7` |
+| 🔀 PR merged #7 | [`@T3by999`](https://github.com/T3by999) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `29/12 19:33 UTC+7` |
+| 🔀 PR merged #8 | [`@T3by999`](https://github.com/T3by999) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `29/12 19:32 UTC+7` |
 | 🔀 PR opened #8 | [`@T3by999`](https://github.com/T3by999) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `29/12 13:31 UTC+7` |
 | 🔀 PR opened #7 | [`@T3by999`](https://github.com/T3by999) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `29/12 13:24 UTC+7` |
 | 🔀 PR opened #6 | [`@T3by999`](https://github.com/T3by999) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `29/12 13:14 UTC+7` |
-| 🔱 Forked | [`@T3by999`](https://github.com/T3by999) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `29/12 13:06 UTC+7` |
-| 📦 Pushed `main` | [`@0xshijn`](https://github.com/0xshijn) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `16/12 09:50 UTC+7` |
-| 🔀 PR merged #5 | [`@Daria893`](https://github.com/Daria893) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `16/12 09:36 UTC+7` |
 
 </div>
 <!--END_SECTION:activity-->
