@@ -97,19 +97,19 @@
 
 <!--START_SECTION:activity-->
 <div align="center">
-  <sub><b>Repos:</b> <code>6</code> &nbsp;·&nbsp; <b>Total Stars:</b> <code>5</code> &nbsp;·&nbsp; <b>Forks:</b> <code>0</code> &nbsp;·&nbsp; <i>Synced automatically via GitHub Actions</i></sub>
+  <sub><b>Repos:</b> <code>6</code> &nbsp;·&nbsp; <b>Total Stars:</b> <code>5</code> &nbsp;·&nbsp; <b>Forks:</b> <code>1</code> &nbsp;·&nbsp; <i>Synced automatically via GitHub Actions</i></sub>
 </div>
 
 <div align="center">
 
 | Activity | Actor | Repository | Time (UTC+7) |
 |---|---|---|---|
+| 🔀 PR opened #8 | [`@T3by999`](https://github.com/T3by999) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `29/12 13:31 UTC+7` |
+| 🔀 PR opened #7 | [`@T3by999`](https://github.com/T3by999) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `29/12 13:24 UTC+7` |
+| 🔀 PR opened #6 | [`@T3by999`](https://github.com/T3by999) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `29/12 13:14 UTC+7` |
+| 🔱 Forked | [`@T3by999`](https://github.com/T3by999) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `29/12 13:06 UTC+7` |
 | 📦 Pushed `main` | [`@0xshijn`](https://github.com/0xshijn) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `16/12 09:50 UTC+7` |
 | 🔀 PR merged #5 | [`@Daria893`](https://github.com/Daria893) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `16/12 09:36 UTC+7` |
-| 📦 Pushed `main` | [`@0xshijn`](https://github.com/0xshijn) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `08/12 16:07 UTC+7` |
-| 🔀 PR opened #5 | [`@Daria893`](https://github.com/Daria893) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `08/12 10:16 UTC+7` |
-| ✨ Created branch | [`@Daria893`](https://github.com/Daria893) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `08/12 10:15 UTC+7` |
-| 📦 Pushed `main` | [`@0xshijn`](https://github.com/0xshijn) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `07/12 17:55 UTC+7` |
 
 </div>
 <!--END_SECTION:activity-->
