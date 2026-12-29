@@ -112,11 +112,6 @@
 | 📦 Pushed `main` | [`@0xshijn`](https://github.com/0xshijn) | [`0xshijn/Kryvnix-Antivirus`](https://github.com/0xshijn/Kryvnix-Antivirus) | `07/12 17:55 UTC+7` |
 
 </div>
-
-<div align="center">
-  <sub><b>Recent Stargazers</b></sub><br />
-  <a href="https://github.com/0xshijn" title="@0xshijn starred 0xshijn/antigravity-custom-theme-mod"><img src="https://avatars.githubusercontent.com/u/240699867?v=4&s=56" width="28" height="28" alt="@0xshijn" /></a>
-</div>
 <!--END_SECTION:activity-->
 
 ---
